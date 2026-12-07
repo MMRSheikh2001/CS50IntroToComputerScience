@@ -9,7 +9,7 @@ int main(){
    scores[1]=17;
    scores[2]=30;
 
-   printf(scores);
+
 
     return 0;
 }
