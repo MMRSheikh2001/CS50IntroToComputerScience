@@ -3,8 +3,17 @@
 int main(){
 
     int n=10;
+    char a='a';
 
-    printf("%i\n",n);
+    char *p=&a;
+
+    printf("%p\n",&n);
+    printf("%p\n",p);
+
+    printf("%c\n",*p);
+
+    
+
 
     return 0;
 }
